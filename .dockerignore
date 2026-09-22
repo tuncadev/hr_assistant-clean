@@ -1,0 +1,16 @@
+.git
+.env
+.env.*
+*.env
+.streamlit/secrets.toml
+node_modules
+temp
+uploads
+.agents
+.codex
+.claude
+.superdesign
+__pycache__
+*.pyc
+venv
+.venv

@@ -1,0 +1,6 @@
+streamlit
+chardet
+docx
+pdfminer
+PyYAML
+crewai

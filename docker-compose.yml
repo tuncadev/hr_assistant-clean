@@ -1,0 +1,12 @@
+version: '3'
+services:
+  my_streamlit_app:
+    image: cvanalyzer
+    ports:
+      - "8501:8501"
+    environment:
+      - OPENAI_API_KEY=${OPENAI_API_KEY:?Set OPENAI_API_KEY in your environment or local .env}
+    volumes:
+      - pardus:/temp
+volumes:
+  pardus:
